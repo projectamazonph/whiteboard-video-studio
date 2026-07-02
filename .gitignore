@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environment
+.venv/
+.venv-whiteboard/
+venv/
+env/
+
+# Generated output
+*.mp4
+*.wav
+*.srt
+*.concat.txt
+
+# Working directories
+.whiteboard-temp/
+audio/
+video/
+whiteboard_output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env

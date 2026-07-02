@@ -1,0 +1,230 @@
+{
+  "title": "Amazon PPC Keyword Research",
+  "topic": "How to research and select high-performing keywords for Amazon PPC campaigns",
+  "generated": "2026-07-02T22:03:08.815806",
+  "total_duration_seconds": 360,
+  "scenes": [
+    {
+      "id": "scene-intro",
+      "scene_type": "intro",
+      "narration": "Welcome! In this lesson, we'll explore amazon ppc keyword research. The foundation of every profitable campaign",
+      "duration_seconds": 25,
+      "draw_order": [
+        {
+          "type": "heading",
+          "content": "Amazon PPC Keyword Research",
+          "position": "center",
+          "size": 56,
+          "color": "primary"
+        },
+        {
+          "type": "text",
+          "content": "The foundation of every profitable campaign",
+          "position": "below_title",
+          "size": 32,
+          "color": "accent"
+        },
+        {
+          "type": "icon",
+          "description": "lightbulb",
+          "position": "right",
+          "size": 100,
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "id": "scene-1",
+      "scene_type": "concept",
+      "narration": "Keywords are the foundation of every Amazon PPC campaign. They determine when your ads show up, who sees them, and ultimately, whether you make a sale. Get your keywords right, and you'll attract buyers ready to purchase. Get them wrong, and you'll waste money on irrelevant clicks.",
+      "duration_seconds": 45,
+      "draw_order": [
+        {
+          "type": "heading",
+          "content": "Why Keywords Matter",
+          "position": "top",
+          "size": 44,
+          "color": "primary"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Control ad targeting & relevance",
+            "Determine cost-per-click",
+            "Separate winners from losers",
+            "Scale profitable campaigns"
+          ],
+          "position": "middle_left",
+          "size": 28,
+          "color": "draw_ink"
+        },
+        {
+          "type": "icon",
+          "description": "target",
+          "position": "right",
+          "size": 100,
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "scene_type": "concept",
+      "narration": "Amazon gives you three match types. Broad match casts the widest net and shows your ad for related searches. Phrase match targets searches containing your exact phrase. Exact match is the most precise, only showing your ad when the search term matches exactly.",
+      "duration_seconds": 50,
+      "draw_order": [
+        {
+          "type": "heading",
+          "content": "Three Keyword Types",
+          "position": "top",
+          "size": 44,
+          "color": "primary"
+        },
+        {
+          "type": "list",
+          "items": [
+            "🔵 Broad Match — Wide reach, low precision",
+            "🟢 Phrase Match — Specific phrases",
+            "🟠 Exact Match — High precision, low volume"
+          ],
+          "position": "middle_left",
+          "size": 28,
+          "color": "draw_ink"
+        },
+        {
+          "type": "icon",
+          "description": "target",
+          "position": "right",
+          "size": 100,
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "scene_type": "concept",
+      "narration": "Start with your product's core attributes. What is it? What does it do? Who is it for? Then expand using Amazon's auto-suggest, search term reports, and competitor ASINs. The goal is to build a list of high-volume, relevant keywords with manageable competition.",
+      "duration_seconds": 55,
+      "draw_order": [
+        {
+          "type": "heading",
+          "content": "The Keyword Research Process",
+          "position": "top",
+          "size": 44,
+          "color": "primary"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. Brainstorm core product terms",
+            "2. Use Amazon auto-suggest",
+            "3. Mine search term reports",
+            "4. Analyze competitor ASINs"
+          ],
+          "position": "middle_left",
+          "size": 28,
+          "color": "draw_ink"
+        },
+        {
+          "type": "icon",
+          "description": "magnifying_glass",
+          "position": "right",
+          "size": 100,
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "scene_type": "example",
+      "narration": "For a portable Bluetooth speaker, you might start with 'bluetooth speaker' then expand to: 'waterproof bluetooth speaker', 'portable speaker with bass', 'shower bluetooth speaker', 'outdoor wireless speaker'",
+      "duration_seconds": 50,
+      "draw_order": [
+        {
+          "type": "heading",
+          "content": "Real Example: Bluetooth Speaker",
+          "position": "top",
+          "size": 44,
+          "color": "primary"
+        },
+        {
+          "type": "text",
+          "content": "Core: bluetooth speaker → Expanded: waterproof, bass, portable, outdoor, shower",
+          "position": "center",
+          "size": 30,
+          "color": "draw_ink"
+        },
+        {
+          "type": "icon",
+          "description": "computer",
+          "position": "top_right",
+          "size": 80,
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "scene_type": "summary",
+      "narration": "Let's recap what we've learned. Keywords are the foundation of PPC. Three match types: broad, phrase, exact. Research: auto-suggest + reports + competitors. Build a keyword list organized by theme.",
+      "duration_seconds": 30,
+      "draw_order": [
+        {
+          "type": "heading",
+          "content": "Quick Recap",
+          "position": "top",
+          "size": 44,
+          "color": "primary"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Keywords are the foundation of PPC",
+            "Three match types: broad, phrase, exact",
+            "Research: auto-suggest + reports + competitors",
+            "Build a keyword list organized by theme"
+          ],
+          "position": "center",
+          "size": 30,
+          "color": "success"
+        },
+        {
+          "type": "icon",
+          "description": "star",
+          "position": "right",
+          "size": 100,
+          "color": "gold"
+        }
+      ]
+    },
+    {
+      "id": "scene-outro",
+      "scene_type": "outro",
+      "narration": "And that wraps it up! Apply these techniques in your next campaign!",
+      "duration_seconds": 15,
+      "draw_order": [
+        {
+          "type": "heading",
+          "content": "Key Takeaway",
+          "position": "top",
+          "size": 44,
+          "color": "primary"
+        },
+        {
+          "type": "text",
+          "content": "Apply these techniques in your next campaign!",
+          "position": "center",
+          "size": 32,
+          "color": "accent"
+        },
+        {
+          "type": "icon",
+          "description": "trophy",
+          "position": "below_title",
+          "size": 100,
+          "color": "gold"
+        }
+      ]
+    }
+  ]
+}
