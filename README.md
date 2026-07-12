@@ -11,6 +11,11 @@
   </p>
 </div>
 
+
+## 📊 Codegraph
+
+See [codegraphs/whiteboard-video-studio.md](./codegraphs/whiteboard-video-studio.md) for the full dependency graph.
+
 ---
 
 **Whiteboard Video Studio** is a complete open-source pipeline for generating whiteboard-style animated training videos with voiceover, animated hand-drawing effects, and professional branding. Built for educators, coaches, and content creators who want high-quality video content without paying for expensive video production tools or APIs.
